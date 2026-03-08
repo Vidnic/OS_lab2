@@ -1,0 +1,19 @@
+cmake_minimum_required(VERSION 3.16)
+project(ThreadProject)
+
+set(CMAKE_CXX_STANDARD 17)
+
+enable_testing()
+
+add_subdirectory(tests/googletest)
+
+include_directories(${gtest_SOURCE_DIR}/include)
+
+add_executable(runTests
+    tests/test_threads.cpp
+    functions.cpp
+)
+
+target_link_libraries(runTests gtest gtest_main)
+
+add_test(NAME runTests COMMAND runTests)

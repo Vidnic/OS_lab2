@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/USER/source/repos/os_lab2/build/cmake_install.cmake",
+		"C:/Users/USER/source/repos/os_lab2/build/tests/googletest/cmake_install.cmake",
+		"C:/Users/USER/source/repos/os_lab2/build/tests/googletest/googlemock/cmake_install.cmake",
+		"C:/Users/USER/source/repos/os_lab2/build/tests/googletest/googletest/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

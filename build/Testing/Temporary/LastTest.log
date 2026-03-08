@@ -1,0 +1,37 @@
+Start testing: Apr 07 22:40 RTZ 2 (çèìà)
+----------------------------------------------------------
+1/1 Testing: runTests
+1/1 Test: runTests
+Command: "C:/Users/USER/source/repos/os_lab2/build/Debug/runTests.exe"
+Directory: C:/Users/USER/source/repos/os_lab2/build
+"runTests" start time: Apr 07 22:40 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from C:\Users\USER\source\repos\os_lab2\tests\googletest\googletest\src\gtest_main.cc
+[==========] Running 3 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 3 tests from ThreadTest
+[ RUN      ] ThreadTest.MinMaxTest
+Min: 1 Max: 9
+[       OK ] ThreadTest.MinMaxTest (118 ms)
+[ RUN      ] ThreadTest.AverageTest
+Average: 3
+[       OK ] ThreadTest.AverageTest (74 ms)
+[ RUN      ] ThreadTest.CombinedTest
+Average: 30
+Min: 10 Max: 50
+[       OK ] ThreadTest.CombinedTest (107 ms)
+[----------] 3 tests from ThreadTest (301 ms total)
+
+[----------] Global test environment tear-down
+[==========] 3 tests from 1 test suite ran. (302 ms total)
+[  PASSED  ] 3 tests.
+<end of output>
+Test time =   0.72 sec
+----------------------------------------------------------
+Test Passed.
+"runTests" end time: Apr 07 22:41 RTZ 2 (çèìà)
+"runTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Apr 07 22:41 RTZ 2 (çèìà)
